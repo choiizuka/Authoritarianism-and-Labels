@@ -3,7 +3,7 @@ Mission No.078 : A Mathematical Audit of Authoritarianism and Labels: Decoupling
 
 [← レポート一覧に戻る](https://github.com/choiizuka/reports-index)
 
-[🇺🇸 for English - Google Translate →](https://translate.google.co.jp/?hl=ja&sl=ja&tl=en&text=https://github.com/choiizuka/reports-index&op=translate)
+[🇺🇸 for English - Google Translate →](https://translate.google.co.jp/?hl=ja&sl=ja&tl=en&text=[https://github.com/choiizuka/reports-index](https://github.com/choiizuka/Authoritarianism-and-Labels)&op=translate)
 
 [CHOIIZUKA＋織田信長AI軍団による紹介と、今後1年でアインシュタインを超える宣言＋年間200本の科学的レポートを公開します🏯嘘だと思ったらAIに読ませてみてください🌹✨](https://choappceo.wordpress.com/2026/05/07/choiizuka-nobunaga-aigundan-mission-surpass-einstein/)
 
